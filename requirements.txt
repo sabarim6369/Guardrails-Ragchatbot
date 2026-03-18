@@ -1,0 +1,2 @@
+streamlit>=1.43.0
+pypdf>=5.4.0
